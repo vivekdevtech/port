@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vivek Kumar | Mathematics & Computing, Full-Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+:root{--ink:#e9f1f7;--dim:#9db3c4;--sky:#0b1a2b;--flare:#ff7a2f;--ice:#7fd6ff;--panel:rgba(8,18,30,.62);
+color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sky);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main{position:relative;z-index:1}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:12vh 6vw}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;margin:0;line-height:.95;letter-spacing:.01em}
+h1{font-size:clamp(3.6rem,14vw,11rem)}
+h1 span{display:inline-block;opacity:0;transform:scale(1.5);filter:blur(10px);animation:slam .9s cubic-bezier(.2,.9,.2,1) forwards}
+@keyframes slam{60%{opacity:1;filter:blur(0)}to{opacity:1;transform:none;filter:blur(0)}}
+h2{font-size:clamp(2.2rem,6vw,4.2rem);margin-bottom:1.2rem}
+.tag{font-family:Anton,Impact,sans-serif;font-size:clamp(1.1rem,3vw,1.7rem);margin:1.4rem 0 .4rem;color:var(--flare);text-shadow:0 0 18px rgba(255,122,47,.55)}
+.sub{color:var(--dim);max-width:34rem}
+.panel{background:var(--panel);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-left:3px solid var(--ice);padding:1.6rem 1.8rem;max-width:44rem;border-radius:4px}
+.panel+.panel{margin-top:1.2rem}
+.panel h3{margin:0 0 .3rem;font-size:1.25rem}
+.panel p{margin:.4rem 0}
+.meta{color:var(--dim);font-size:.92rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.chips b{font-weight:600;font-size:.85rem;border:1px solid var(--ice);color:var(--ice);padding:.15rem .7rem;border-radius:99px}
+.hot{border-left-color:var(--flare)}
+ol{list-style:none;margin:0;padding:0;max-width:44rem}
+ol li{position:relative;padding:0 0 1.6rem 2rem;border-left:2px solid rgba(127,214,255,.4);margin-left:.5rem}
+ol li::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--flare);box-shadow:0 0 14px var(--flare)}
+ol li strong{display:block}
+.poem{font-size:clamp(1.15rem,2.6vw,1.5rem);line-height:1.8;font-style:italic;max-width:30rem}
+a{color:var(--ice)}
+a:focus-visible{outline:3px solid var(--flare);outline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.4rem}
+.links a{font-family:Anton,Impact,sans-serif;font-size:1.4rem;text-decoration:none;color:#06121e;background:var(--ice);padding:.5rem 1.4rem;border-radius:3px;transition:transform .15s,background .15s}
+.links a:hover{transform:translateY(-3px);background:var(--flare)}
+footer{position:relative;z-index:1;text-align:center;padding:2rem;color:var(--dim);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){h1 span{animation:none;opacity:1;transform:none;filter:none}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main>
+<section id="top">
+<h1 id="name" aria-label="Vivek Kumar"></h1>
+<p class="tag">No aura. Just pure skill.</p>
+<p class="sub">Mathematics &amp; Computing student and full-stack developer from Supaul, Bihar. I build real tools in JavaScript, Node.js and Electron. Scroll to watch the jet go down, and tap anywhere for another blast.</p>
+</section>
+
+<section id="about">
+<h2>Ejected, then built</h2>
+<div class="panel">
+<p>I learn by building. Before my degree I spent years teaching myself software development, one small project at a time, until the projects started solving real problems for real people.</p>
+<p>Today I study Mathematics &amp; Computer Science at Bihar Engineering University, Patna, and keep shipping: desktop apps, mobile apps, and tools that make daily life a little easier.</p>
+<p class="meta">Off screen: badminton, tug of war, kabaddi, hackathons, and learning Japanese.</p>
+</div>
+</section>
+
+<section id="work">
+<h2>Projects</h2>
+<div class="panel hot">
+<h3>Operation 20-20-20: Eye Care Reminder</h3>
+<p class="meta">May 2026 to Jun 2026 &middot; Desktop app</p>
+<p>A desktop reminder built around the 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds. It runs in a dark, terminal-style interface with a countdown and a full-screen break mode. Packaged as an installable app with electron-builder.</p>
+<div class="chips"><b>JavaScript</b><b>Electron.js</b><b>electron-builder</b><b>UI design</b></div>
+<p><a href="https://github.com/vivekdevtech/eye-reminder">View on GitHub</a></p>
+</div>
+<div class="panel hot">
+<h3>NBPDCL Electricity Balance Checker</h3>
+<p class="meta">Mar 2026 to Apr 2026 &middot; Mobile app</p>
+<p>A mobile app that lets users check their NBPDCL electricity balance fast: enter the CA number, see the balance, and go on to recharge. Built with a simple Hindi-first interface so anyone in North Bihar can use it.</p>
+<div class="chips"><b>JavaScript</b><b>Capacitor.js</b><b>Problem solving</b></div>
+<p><a href="https://github.com/vivekdevtech/nbpdcl-app">View on GitHub</a></p>
+</div>
+<div class="panel">
+<h3>Sorting Algorithms Visualizer</h3>
+<p class="meta">In progress &middot; Web</p>
+<p>An animated visualizer that shows how sorting algorithms compare and swap, step by step, so the logic is easy to see. Pure HTML, CSS and JavaScript, headed for GitHub Pages.</p>
+<div class="chips"><b>JavaScript</b><b>Algorithms</b><b>Canvas</b></div>
+</div>
+</section>
+
+<section id="path">
+<h2>Flight path</h2>
+<ol>
+<li><strong>2021</strong>Started a diploma in Computer Science at Government Polytechnic Institute and began building on the side.</li>
+<li><strong>2024 to 2026</strong>Taught myself JavaScript, React.js, Node.js and Electron by shipping projects.</li>
+<li><strong>May 2026</strong>EF SET English certificate.</li>
+<li><strong>Jul 2026</strong>Began B.Tech in Mathematics &amp; Computer Science at Bihar Engineering University, Patna.</li>
+<li><strong>Sep 2026</strong>Certificate of Participation, Internal Hackathon SIH 2026, Supaul College of Engineering. Also certified in programming through Cisco Networking Academy.</li>
+</ol>
+</section>
+
+<section id="skills">
+<h2>Loadout</h2>
+<div class="panel">
+<p>Daily drivers</p>
+<div class="chips"><b>JavaScript</b><b>Node.js</b><b>Electron.js</b><b>Capacitor.js</b><b>React.js</b><b>C</b></div>
+<p style="margin-top:1.2rem">Also in the kit</p>
+<div class="chips"><b>User interface design</b><b>electron-builder</b><b>Mathematics</b><b>Creative problem solving</b><b>Git &amp; GitHub</b></div>
+</div>
+</section>
+
+<section id="poem">
+<h2>Free fall</h2>
+<p class="poem">The sky is wide, the engine&rsquo;s gone,<br>
+So eject, and let the code go on.<br>
+Every bug is a cloud to cross,<br>
+Every build, a gain from loss.<br>
+Look away for twenty seconds,<br>
+Rest your eyes, then fix what beckons.<br>
+No aura needed, no applause,<br>
+Just the curve, and the laws.</p>
+</section>
+
+<section id="contact">
+<h2>Land here</h2>
+<p class="sub">Open to projects, hackathon teams and internships. The fastest way to reach me is through LinkedIn or GitHub.</p>
+<div class="links">
+<a href="https://github.com/vivekdevtech">GitHub</a>
+<a href="https://www.linkedin.com/in/vivek-kumar-a54922222">LinkedIn</a>
+</div>
+</section>
+</main>
+<footer>Original artwork and code by Vivek Kumar. Inspired by a jet that had a very bad day.</footer>
+
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var nm=document.getElementById('name'),txt='VIVEK KUMAR',d=0;
+txt.split('').forEach(function(c,i){var s=document.createElement('span');s.textContent=c===' '?'\u00a0':c;s.setAttribute('aria-hidden','true');d+=.08+i*.035;s.style.animationDelay=d+'s';nm.appendChild(s)});
+
+var cv=document.getElementById('sky'),g=cv.getContext('2d'),W,H,dpr;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0)}
+size();addEventListener('resize',size);
+
+var clouds=[];
+for(var i=0;i<46;i++)clouds.push({x:Math.random(),y:Math.random(),r:60+Math.random()*140,z:.3+Math.random()*1.4,a:.05+Math.random()*.1});
+
+function mix(a,b,t){return a.map(function(v,i){return Math.round(v+(b[i]-v)*t)})}
+function rgb(c){return 'rgb('+c.join(',')+')'}
+var C0=[8,20,36],C1=[44,72,96],C2=[226,140,86];
+
+var cur=0,tgt=0,P=[],heat=.3,shake=0,fl=0,hit=false,lit=false;
+function boom(x,y){
+ x=x==null?(W<700?W*.5:W*.72):x;y=y==null?H*.3+Math.max(0,Math.min(cur/.3,1))*H*.9:y;
+ heat=1.5;shake=reduce?0:28;fl=1;lit=true;
+ for(var i=0;i<150;i++){var a=Math.random()*6.283,s=Math.random()*(i<50?10:5)+1;P.push({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:0,m:50+Math.random()*50,r:14+Math.random()*34,t:0})}
+ for(i=0;i<80;i++){a=Math.random()*6.283;s=4+Math.random()*16;P.push({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-2,l:0,m:30+Math.random()*40,r:2,t:1})}
+ P.push({x:x,y:y,vx:0,vy:0,l:0,m:45,r:10,t:2});
+}
+function parts(){
+ g.globalCompositeOperation='lighter';
+ for(var i=P.length-1;i>=0;i--){var q=P[i];q.l++;var k=q.l/q.m;
+  if(k>=1){P.splice(i,1);continue}
+  if(q.t===2){g.strokeStyle='rgba(255,200,140,'+(.7*(1-k))+')';g.lineWidth=6*(1-k)+1;g.beginPath();g.arc(q.x,q.y,k*Math.max(W,H)*.6,0,7);g.stroke();continue}
+  q.x+=q.vx;q.y+=q.vy;
+  if(q.t===1){q.vy+=.25;g.fillStyle='rgba(255,'+(200-k*120|0)+',80,'+(1-k)+')';g.fillRect(q.x,q.y,2.5,2.5);continue}
+  q.vx*=.95;q.vy=q.vy*.95-.12;
+  var r=q.r*(1+k*1.8),col=k<.35?'255,'+(230-k*400|0)+',120':k<.7?'255,'+(110-k*60|0)+',30':'120,40,12';
+  var rg=g.createRadialGradient(q.x,q.y,0,q.x,q.y,r);rg.addColorStop(0,'rgba('+col+','+(.55*(1-k))+')');rg.addColorStop(1,'rgba('+col+',0)');
+  g.fillStyle=rg;g.beginPath();g.arc(q.x,q.y,r,0,7);g.fill();}
+ g.globalCompositeOperation='source-over';
+}
+var R=[];
+function launch(tx,ty){R.push({tx:tx,ty:ty,l:0,m:34,x0:W*.12,y0:H+30});R.push({tx:tx,ty:ty,l:-14,m:34,x0:W*.88,y0:H+30})}
+setTimeout(function(){launch()},1500);
+addEventListener('pointerdown',function(e){launch(e.clientX,e.clientY)});
+function prog(){var h=document.documentElement.scrollHeight-innerHeight;tgt=h>0?scrollY/h:0}
+addEventListener('scroll',prog,{passive:true});prog();
+
+function jet(x,y,a,s){
+ g.save();g.translate(x,y);g.rotate(a);g.scale(s,s);
+ g.fillStyle='#1b2733';g.strokeStyle='#4a6073';g.lineWidth=2;
+ g.beginPath();g.moveTo(-90,0);g.lineTo(-50,-8);g.lineTo(30,-10);g.lineTo(95,-2);g.lineTo(30,10);g.lineTo(-50,8);g.closePath();g.fill();g.stroke();
+ g.beginPath();g.moveTo(10,0);g.lineTo(-30,-62);g.lineTo(-48,-62);g.lineTo(-34,0);g.closePath();g.fill();g.stroke();
+ g.beginPath();g.moveTo(10,0);g.lineTo(-30,62);g.lineTo(-48,62);g.lineTo(-34,0);g.closePath();g.fill();g.stroke();
+ g.beginPath();g.moveTo(-80,-3);g.lineTo(-100,-26);g.lineTo(-110,-26);g.lineTo(-96,-3);g.closePath();g.fill();g.stroke();
+ g.fillStyle='#ff7a2f';g.beginPath();g.moveTo(-90,0);g.lineTo(-150,-7);g.lineTo(-150,7);g.closePath();g.fill();
+ g.restore();
+}
+function pilot(x,y,a){
+ g.save();g.translate(x,y);g.rotate(a);
+ g.fillStyle='#e9f1f7';g.beginPath();g.arc(0,-16,6,0,7);g.fill();
+ g.fillStyle='#d1621c';g.fillRect(-5,-10,10,18);
+ g.fillRect(-14,-8,9,3);g.fillRect(5,-8,9,3);g.fillRect(-5,8,4,12);g.fillRect(1,8,4,12);
+ g.restore();
+}
+
+function frame(t){
+ cur+= reduce?(tgt-cur):(tgt-cur)*.07;
+ var sx=0,sy=0;if(shake>.5){sx=(Math.random()-.5)*shake;sy=(Math.random()-.5)*shake;shake*=.92}
+ g.setTransform(dpr,0,0,dpr,sx*dpr,sy*dpr);
+ var p=cur,sec=t/1000;
+ var top=p<.5?mix(C0,C1,p*2):mix(C1,C2,(p-.5)*2);
+ var bot=p<.5?mix(C1,[90,120,145],p*2):mix([90,120,145],[255,190,120],(p-.5)*2);
+ var gr=g.createLinearGradient(0,0,0,H);gr.addColorStop(0,rgb(top));gr.addColorStop(1,rgb(bot));
+ g.fillStyle=gr;g.fillRect(-40,-40,W+80,H+80);
+
+ for(var i=0;i<clouds.length;i++){
+  var c=clouds[i],y=((c.y*H*1.4-p*H*5*c.z)%(H*1.4)+H*1.4)%(H*1.4)-H*.2;
+  var x=c.x*W+Math.sin(sec*.1*c.z+i)*30;
+  var rg=g.createRadialGradient(x,y,0,x,y,c.r*c.z);
+  var al=c.a*(.6+c.z*.5);
+  rg.addColorStop(0,'rgba(235,244,252,'+al+')');rg.addColorStop(1,'rgba(235,244,252,0)');
+  g.fillStyle=rg;g.save();g.translate(x,y);g.scale(2.2,1);g.translate(-x,-y);g.beginPath();g.arc(x,y,c.r*c.z,0,7);g.fill();g.restore();
+ }
+
+ var cx=W<700?W*.5:W*.72;
+ var jp=Math.min(p/.3,1);
+ if(jp<1){
+  var jy=H*.3+jp*H*.9,ja=.35+jp*5.5+Math.sin(sec*.8)*.05;
+  g.globalAlpha=1-jp*.4;jet(cx+jp*60,jy,ja,W<700?.7:1);g.globalAlpha=1;
+  if(lit)for(var e=0;e<2;e++)P.push({x:cx+jp*60-40+Math.random()*30,y:jy+(Math.random()-.5)*20,vx:-1+Math.random()*2,vy:-1-Math.random()*2,l:0,m:25+Math.random()*20,r:12+Math.random()*14,t:0});
+  if(p>.03){var ft=p-.03;
+   for(var k=0;k<14;k++){var sx=cx+jp*60-k*10*Math.cos(ja),sy=jy-k*10*Math.sin(ja);
+    g.fillStyle='rgba(255,'+(120+k*8)+',60,'+(.35-k*.02)+')';g.beginPath();g.arc(sx,sy,10-k*.5,0,7);g.fill()}}
+ }
+ if(p>.03){
+  var pt=(p-.03)/.97,py=H*.25+pt*H*.55+Math.sin(pt*14)*8,px=cx-40-pt*30+Math.sin(pt*9+sec*.6)*26;
+  pilot(px,py,Math.sin(pt*9+sec*.6)*.5+pt*2);
+ }
+ if(p>=.03&&!hit){hit=true;launch()}if(p<.01)hit=false;
+ heat+=(.3-heat)*.012;
+ var fg=g.createLinearGradient(0,H,0,H*.4);fg.addColorStop(0,'rgba(255,90,20,'+Math.min(.6,heat*.4)+')');fg.addColorStop(1,'rgba(255,90,20,0)');g.fillStyle=fg;g.fillRect(-40,H*.4,W+80,H);
+ for(var n=0,nn=1+(heat*3|0);n<nn;n++){P.push({x:Math.random()*W,y:H+10,vx:(Math.random()-.5)*1.5,vy:-(3+Math.random()*3),l:0,m:40+Math.random()*30,r:20+Math.random()*30,t:0});
+  if(Math.random()<.25)P.push({x:Math.random()*W,y:H,vx:(Math.random()-.5)*3,vy:-(6+Math.random()*6),l:0,m:60+Math.random()*40,r:2,t:1})}
+ for(var j=R.length-1;j>=0;j--){var rk=R[j];rk.l++;if(rk.l<0)continue;var u=rk.l/rk.m;
+ var tx=rk.tx==null?(W<700?W*.5:W*.72):rk.tx,ty=rk.ty==null?H*.3+Math.max(0,Math.min(cur/.3,1))*H*.9:rk.ty;
+ if(u>=1){boom(tx,ty);R.splice(j,1);continue}
+ var w=u*u*.6+u*.4,rx=rk.x0+(tx-rk.x0)*w,ry=rk.y0+(ty-rk.y0)*w-Math.sin(u*3.14)*70;
+ var ang=Math.atan2(ry-(rk.py==null?ry+1:rk.py),rx-(rk.px==null?rx-1:rk.px));rk.px=rx;rk.py=ry;
+ P.push({x:rx,y:ry,vx:0,vy:0,l:0,m:30,r:9,t:0});
+ g.save();g.translate(rx,ry);g.rotate(ang);g.fillStyle='#d5dde3';g.fillRect(-18,-3,30,6);g.beginPath();g.moveTo(12,-3);g.lineTo(22,0);g.lineTo(12,3);g.fill();g.fillStyle='#ff7a2f';g.beginPath();g.moveTo(-18,-3);g.lineTo(-38,0);g.lineTo(-18,3);g.fill();g.restore()}
+ parts();
+ if(fl>.02){g.fillStyle='rgba(255,240,210,'+(fl*.75)+')';g.fillRect(-40,-40,W+80,H+80);fl*=.9}
+ var f=Math.max(0,1-Math.abs(p-.03)/.025);
+ if(f>0){g.fillStyle='rgba(255,244,225,'+(f*.8)+')';g.fillRect(0,0,W,H)}
+ var v=g.createRadialGradient(W/2,H/2,H*.3,W/2,H/2,H*.9);
+ v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.45)');g.fillStyle=v;g.fillRect(0,0,W,H);
+ requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
